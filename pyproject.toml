@@ -1,0 +1,33 @@
+[project]
+name = "crosswitness"
+version = "0.1.0"
+description = "Use a creator's burned-in subtitles as ground truth when correcting ASR transcripts"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Skarn" }]
+keywords = ["asr", "subtitles", "ocr", "whisper", "chinese", "transcript"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Natural Language :: Chinese (Simplified)",
+]
+dependencies = ["jieba>=0.42"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/skarn-sec/crosswitness"
+Repository = "https://github.com/skarn-sec/crosswitness"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

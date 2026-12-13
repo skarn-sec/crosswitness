@@ -1,0 +1,30 @@
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# test
+.pytest_cache/
+.coverage
+htmlcov/
+
+# editors / os
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# tooling
+.mypy_cache/
+.ruff_cache/
+
+# experiment output - never commit generated transcripts
+.tmp-*/
+out/
+*.corrected.txt
